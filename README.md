@@ -180,11 +180,11 @@ Tune the setpoint and gains iteratively, with the wheels clear of the ground for
 
 ## 🎥 Project Demo Video
 
-**Demo 1 — full 23-second clip**
+**Demo 1**
 
 ![Self-balancing car first demo converted to a full-length GIF](images/Self1.gif)
 
-**Demo 2 — full 14-second clip**
+**Demo 2**
 
 ![Self-balancing car second demo converted to a full-length GIF](images/Self2.gif)
 
