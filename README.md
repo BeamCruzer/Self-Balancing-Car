@@ -60,7 +60,7 @@ This project demonstrates **closed-loop control systems**, **sensor fusion**, an
 #define IN2 9
 #define IN3 8
 #define IN4 6
-#define INT 2
+#define INT 2  // MPU6050 interrupt pin to Arduino D2
 
 // MPU6050 I2C Pins
 // SDA -> A4
@@ -68,7 +68,7 @@ This project demonstrates **closed-loop control systems**, **sensor fusion**, an
 ```
 
 The complete source code is available here:  
-📂 `code/Self_balancing_car.ino`
+📂 [Self_balancing_car.ino](code/Self_balancing_car.ino)
 
 ---
 
@@ -163,7 +163,7 @@ PID tuning must be done gradually for stable balancing.
 3. Observe balancing behavior  
 4. Fine-tune PID values if required  
 
-Once tuned correctly, the robot will balance smoothly. The only way to tune PID perfectly is by hit and trial.
+Tune the setpoint and gains iteratively, with the wheels clear of the ground for initial checks.
   
 
 ---
@@ -179,6 +179,16 @@ Once tuned correctly, the robot will balance smoothly. The only way to tune PID 
 ---
 
 ## 🎥 Project Demo Video
+
+**Demo 1 — full 23-second clip**
+
+![Self-balancing car first demo converted to a full-length GIF](images/Self1.gif)
+
+**Demo 2 — full 14-second clip**
+
+![Self-balancing car second demo converted to a full-length GIF](images/Self2.gif)
+
+The GIFs cover both source clips at a reduced frame rate and resolution. The original videos are linked below.
 
 🔗 **Click here to watch the Self Balancing Robot demo:**  
 [Google Drive – Project Demo Video 1](https://drive.google.com/file/d/1gbC69rz2XNDJruuMyDZ-bEpYqD_wOsdk/view?usp=sharing)<br>
@@ -208,7 +218,7 @@ Once tuned correctly, the robot will balance smoothly. The only way to tune PID 
 
 ## 📜 License
 
-This project is licensed under the **MIT License** — feel free to use, modify, and distribute.
+This project is licensed under the [MIT License](LICENSE) — feel free to use, modify, and distribute.
 
 ---
 
